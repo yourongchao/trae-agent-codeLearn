@@ -1,0 +1,32 @@
+name: 功能请求（Feature Request）
+description: 为本项目建议新功能或功能更新
+labels: ['type/feature', 'status/need-triage']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你抽出时间填写这份功能请求表单！在提交功能请求之前，请先搜索 https://github.com/bytedance/trae-agent/issues ，确认是否已有涵盖同一想法的 issue。
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 你希望添加或更新什么功能？
+      description: 清晰简洁地描述该功能请求。
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: 为什么你需要这个功能？
+      description: 清晰简洁地描述需要该功能的理由。
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-info
+    attributes:
+      label: 你认为与该功能请求相关的其他信息
+      description: 在此添加关于该想法的其他上下文信息。
+    validations:
+      required: false

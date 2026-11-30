@@ -1,0 +1,24 @@
+name: 问题咨询（Question）
+description: 提出关于 Trae Agent 的问题
+labels: ['type/question', 'status/need-triage']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你抽出时间填写这份问题表单！在提问之前，请先搜索 https://github.com/bytedance/trae-agent/issues ，确认是否已有涵盖同一问题的 issue。
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 你的问题是什么？
+      description: 清晰简洁地描述该问题。
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-info
+    attributes:
+      label: 你认为与该问题相关的其他信息
+      description: 在此添加关于该问题的其他上下文信息。
+    validations:
+      required: false

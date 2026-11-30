@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Trae Agent 讨论区（Discussions）
+    url: https://github.com/bytedance/trae-agent/discussions
+    about: 关于一般性问题、路线图和想法，请在此讨论。
+  - name: Trae AI IDE 社区
+    url: https://discord.gg/VwaQ4ZBHvC
+    about: 所有与产品相关的咨询，请加入 Discord 社区。
